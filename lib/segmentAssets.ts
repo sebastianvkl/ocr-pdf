@@ -81,6 +81,11 @@ export const generateSegmentAssets = async (
   const createdAssets: LayoutAsset[] = [];
 
   for (const segment of segments) {
+    if (segment.asset) {
+      updatedSegments.push(segment);
+      continue;
+    }
+
     if (!ASSET_TYPES.has(segment.type) || !segment.bbox) {
       updatedSegments.push(segment);
       continue;

@@ -51,7 +51,7 @@ export type LayoutSegmentType =
   | "separator"
   | "other";
 
-export type LayoutSegmentSource = "layout" | "placeholder" | "detector";
+export type LayoutSegmentSource = "layout" | "placeholder" | "detector" | "vision";
 
 export interface LayoutAsset {
   id: string;

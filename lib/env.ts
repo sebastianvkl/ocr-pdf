@@ -105,6 +105,18 @@ export const env = {
     return boolFromEnv(process.env.ENABLE_FIGURE_DETECTOR, true);
   },
   /**
+   * Whether to invoke the DeepInfra vision block extractor.
+   */
+  get enableVisionBlocks(): boolean {
+    return boolFromEnv(process.env.ENABLE_VISION_BLOCKS, true);
+  },
+  /**
+   * Vision model identifier used for layout/figure detection.
+   */
+  get visionModel(): string {
+    return process.env.VISION_MODEL ?? "Qwen/Qwen2.5-VL-32B-Instruct";
+  },
+  /**
    * Number of pages per work item batch for the olmocr pipeline.
    */
   get olmocrPagesPerGroup(): number {

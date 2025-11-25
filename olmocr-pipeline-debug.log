@@ -2280,3 +2280,65 @@ Worker ID
 2025-11-22 23:28:10,898 - __main__ - INFO - Finished Output tokens/sec rate: 342.89
 2025-11-22 23:28:10,898 - __main__ - INFO - ================================================================================
 2025-11-22 23:28:10,898 - __main__ - INFO - Work done
+2025-11-22 23:29:14,731 - __main__ - INFO - If you run out of GPU memory during start-up or get 'KV cache is larger than available memory' errors, retry with lower values, e.g. --gpu_memory_utilization 0.80  --max_model_len 16384
+2025-11-22 23:29:14,771 - __main__ - INFO - Got --pdfs argument, going to add to the work queue
+2025-11-22 23:29:14,771 - __main__ - INFO - Loading file at /Users/bastivkl/Downloads/ocr-jobs/baf89898-1143-4310-9c34-5fd1d9ca18f2/input.pdf as PDF document
+2025-11-22 23:29:14,771 - __main__ - INFO - Found 1 total pdf paths to add
+2025-11-22 23:29:14,781 - __main__ - INFO - Calculated items_per_group: 8 based on average pages per PDF: 1.00
+2025-11-22 23:29:14,782 - __main__ - INFO - Starting pipeline with PID 53406
+2025-11-22 23:29:14,782 - __main__ - INFO - Using external server at https://api.deepinfra.com/v1/openai
+2025-11-22 23:29:15,200 - __main__ - INFO - vllm server is ready.
+2025-11-22 23:29:15,201 - __main__ - INFO - Queue remaining: 1
+2025-11-22 23:29:15,201 - __main__ - INFO - 
+Metric Name                        Lifetime (tokens/sec)     Recently (tokens/sec)
+----------------------------------------------------------------------------------
+2025-11-22 23:29:15,201 - __main__ - INFO - 
+Worker ID
+---------
+2025-11-22 23:29:15,202 - __main__ - INFO - Worker 0 processing work item 76738b6692680c93185b84af24614f5eea69a846
+2025-11-22 23:29:15,202 - __main__ - INFO - Created all tasks for 76738b6692680c93185b84af24614f5eea69a846
+2025-11-22 23:29:15,204 - __main__ - DEBUG - Got 1 pages to do for /Users/bastivkl/Downloads/ocr-jobs/baf89898-1143-4310-9c34-5fd1d9ca18f2/input.pdf in worker 0
+2025-11-22 23:29:15,658 - __main__ - DEBUG - Built page query for /Users/bastivkl/Downloads/ocr-jobs/baf89898-1143-4310-9c34-5fd1d9ca18f2/input.pdf-1
+2025-11-22 23:29:21,793 - __main__ - INFO - Finished TaskGroup for worker on 76738b6692680c93185b84af24614f5eea69a846
+2025-11-22 23:29:21,793 - __main__ - INFO - Got 1 docs for 76738b6692680c93185b84af24614f5eea69a846
+2025-11-22 23:29:21,795 - __main__ - INFO - Writing 1 markdown files for 76738b6692680c93185b84af24614f5eea69a846
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 1 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 2 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 3 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 4 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 5 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 6 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 7 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 8 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 9 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 10 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 11 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 12 exiting due to empty queue
+2025-11-22 23:29:21,797 - __main__ - INFO - Worker 13 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 14 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 15 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 16 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 17 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 18 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 19 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - Worker 0 exiting due to empty queue
+2025-11-22 23:29:21,798 - __main__ - INFO - ================================================================================
+2025-11-22 23:29:21,798 - __main__ - INFO - FINAL METRICS SUMMARY
+2025-11-22 23:29:21,798 - __main__ - INFO - ================================================================================
+2025-11-22 23:29:21,798 - __main__ - INFO - Total elapsed time: 7.07 seconds
+2025-11-22 23:29:21,798 - __main__ - INFO - Total Server Input tokens: 2,410
+2025-11-22 23:29:21,798 - __main__ - INFO - Total Server Output tokens: 944
+2025-11-22 23:29:21,798 - __main__ - INFO - Finished input tokens: 2,410
+2025-11-22 23:29:21,798 - __main__ - INFO - Finished output tokens: 944
+2025-11-22 23:29:21,798 - __main__ - INFO - Completed pages: 1
+2025-11-22 23:29:21,798 - __main__ - INFO - Failed pages: 0
+2025-11-22 23:29:21,799 - __main__ - INFO - Page Failure rate: 0.00%
+2025-11-22 23:29:21,799 - __main__ - INFO - 
+2025-11-22 23:29:21,799 - __main__ - INFO - Pages finished by attempt number:
+2025-11-22 23:29:21,799 - __main__ - INFO -   Attempt 0: 1 pages (100.0%) - Cumulative: 1 (100.0%)
+2025-11-22 23:29:21,799 - __main__ - INFO - Server Input tokens/sec rate: 340.89
+2025-11-22 23:29:21,799 - __main__ - INFO - Server Output tokens/sec rate: 133.53
+2025-11-22 23:29:21,799 - __main__ - INFO - Finished Input tokens/sec rate: 340.89
+2025-11-22 23:29:21,799 - __main__ - INFO - Finished Output tokens/sec rate: 133.53
+2025-11-22 23:29:21,799 - __main__ - INFO - ================================================================================
+2025-11-22 23:29:21,799 - __main__ - INFO - Work done
